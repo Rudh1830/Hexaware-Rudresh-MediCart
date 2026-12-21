@@ -7,3 +7,4 @@ const res = db.products.updateOne(
   { $inc: { stockQty: -5 } }
 );
 printjson(res);
+

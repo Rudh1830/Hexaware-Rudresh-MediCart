@@ -17,3 +17,4 @@ db.returns_feedback.aggregate([
   { $group: { _id: "$reasonCode", count: { $sum: 1 }, avgRating: { $avg: "$satisfaction" } } },
   { $sort: { count: -1 } }
 ]);
+

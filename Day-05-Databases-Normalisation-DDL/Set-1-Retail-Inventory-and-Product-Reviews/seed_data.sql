@@ -42,3 +42,4 @@ SELECT * FROM Products WHERE is_discontinued = 1;
 -- 2. Missing parent:  INSERT INTO Products (sku, product_name, category_id, supplier_id) VALUES ('SKU999', 'Bad', 999, 1);
 -- 3. Negative qty:    INSERT INTO Inventory (sku, warehouse_id, quantity) VALUES ('SKU001', 2, -5);
 -- 4. NULL mandatory:  INSERT INTO Products (sku, product_name, category_id, supplier_id) VALUES ('SKU998', NULL, 1, 1);
+

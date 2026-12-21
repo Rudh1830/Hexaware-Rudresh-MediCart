@@ -24,3 +24,4 @@ SELECT product_id, sales_month, monthly_sales,
        LAG(monthly_sales) OVER (PARTITION BY product_id ORDER BY sales_month) AS prev_month_sales,
        monthly_sales - LAG(monthly_sales) OVER (PARTITION BY product_id ORDER BY sales_month) AS mom_change
 FROM monthly_product_sales;
+

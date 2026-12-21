@@ -21,3 +21,4 @@ db.customer_activity_logs
   .find({ customerId: "CUST-01", eventType: "LOGIN" })
   .sort({ timestamp: -1 })
   .limit(5);
+

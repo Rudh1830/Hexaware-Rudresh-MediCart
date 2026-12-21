@@ -45,3 +45,4 @@ CREATE TABLE Billing (
 ALTER TABLE Patients ADD insurance_id VARCHAR(30) NULL;
 -- Rename example: EXEC sp_rename 'Billing', 'PatientBilling';
 -- Drop constraint example: ALTER TABLE Billing DROP CONSTRAINT CK__Billing__bill_am...;
+

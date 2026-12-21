@@ -139,3 +139,4 @@ if __name__ == "__main__":
     print(f"[Task 4] Longest consecutive days > 100 claims: {longest_high_claim_run(daily)}")
 
     print(f"[Task 5] Merged claims: {merge_sorted_claims([101, 105, 120], [102, 105, 115, 130])}")
+

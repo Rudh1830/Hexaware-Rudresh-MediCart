@@ -45,3 +45,4 @@ WHERE s1.shipping_cost < (
     WHERE s2.origin_hub_id = s1.origin_hub_id
 )
 GROUP BY s1.origin_hub_id;
+

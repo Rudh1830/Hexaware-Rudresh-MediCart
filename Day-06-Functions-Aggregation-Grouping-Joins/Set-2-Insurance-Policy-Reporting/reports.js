@@ -19,3 +19,4 @@ db.claims_notes.aggregate([
   { $sort: { totalClaims: -1 } },
   { $limit: 3 }
 ]);
+

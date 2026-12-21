@@ -22,3 +22,4 @@ db.clinical_notes.insertMany([
 ]);
 
 db.clinical_notes.find({ diagnosis: "Hypertension" });
+

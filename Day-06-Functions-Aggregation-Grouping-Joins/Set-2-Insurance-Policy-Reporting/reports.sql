@@ -58,3 +58,4 @@ FROM policies p
 JOIN premiums pr ON p.policy_id = pr.policy_id
 GROUP BY agent_id
 ORDER BY total_premium DESC;
+

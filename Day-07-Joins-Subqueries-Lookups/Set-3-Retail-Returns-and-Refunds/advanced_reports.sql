@@ -40,3 +40,4 @@ HAVING SUM(rf.refund_amount) >= ALL (
     WHERE s2.region = s.region
     GROUP BY s2.store_id
 );
+

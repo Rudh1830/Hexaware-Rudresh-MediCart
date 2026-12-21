@@ -14,3 +14,4 @@ WITH FlightBookings AS (
 SELECT flight_id, passenger_id, fare, fare_rank, fare_dense_rank, running_revenue
 FROM FlightBookings
 ORDER BY flight_id, fare_rank;
+

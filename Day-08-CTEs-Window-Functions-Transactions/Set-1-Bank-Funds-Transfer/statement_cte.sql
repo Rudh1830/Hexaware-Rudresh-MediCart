@@ -14,3 +14,4 @@ WITH MonthlyStatement AS (
 SELECT account_id, row_num, txn_id, txn_date, amount, prev_balance, balance_after
 FROM MonthlyStatement
 ORDER BY account_id, row_num;
+

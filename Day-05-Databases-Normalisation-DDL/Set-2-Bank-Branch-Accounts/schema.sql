@@ -28,3 +28,4 @@ CREATE TABLE Accounts (
     CONSTRAINT FK_Accounts_Customers FOREIGN KEY (customer_id) REFERENCES Customers(customer_id) ON DELETE NO ACTION,
     CONSTRAINT FK_Accounts_Branches FOREIGN KEY (branch_id) REFERENCES Branches(branch_id) ON DELETE NO ACTION
 );
+

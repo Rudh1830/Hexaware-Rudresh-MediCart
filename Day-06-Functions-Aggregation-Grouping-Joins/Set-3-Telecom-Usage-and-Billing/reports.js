@@ -18,3 +18,4 @@ db.usage_events.aggregate([
   { $sort: { totalSessions: -1 } },
   { $limit: 1 }
 ]);
+

@@ -27,3 +27,4 @@ db.loans.aggregate([
     }
   }
 ]);
+

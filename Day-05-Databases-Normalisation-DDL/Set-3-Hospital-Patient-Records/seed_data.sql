@@ -17,3 +17,4 @@ WHERE MONTH(v.visit_date) = MONTH(GETDATE()) AND YEAR(v.visit_date) = YEAR(GETDA
 SELECT d.doctor_name, dep.department_name
 FROM Doctors d JOIN Departments dep ON d.department_id = dep.department_id
 WHERE dep.department_name LIKE 'Cardio%';
+

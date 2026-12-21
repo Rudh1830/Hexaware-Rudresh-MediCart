@@ -52,3 +52,4 @@ SELECT TOP 10 subscriber_id, SUM(data_mb) AS total_data_mb
 FROM call_records
 GROUP BY subscriber_id
 ORDER BY total_data_mb DESC;
+

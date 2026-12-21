@@ -167,3 +167,4 @@ if __name__ == "__main__":
 
     intervals = [(9, 10), (9, 12), (10, 11), (11, 13), (12, 14), (13, 15)]
     print(f"[Task 5] Max appointments -> DP: {max_appointments_dp(intervals)}, Greedy: {max_appointments_greedy(intervals)}")
+

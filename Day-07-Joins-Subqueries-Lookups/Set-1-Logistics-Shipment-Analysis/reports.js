@@ -16,3 +16,4 @@ db.carriers.aggregate([
   { $lookup: { from: "shipments", localField: "_id", foreignField: "carrierId", as: "shipments" } },
   { $addFields: { avgDelayDays: { $avg: "$shipments.delayDays" }, shipmentCount: { $size: "$shipments" } } }
 ]);
+

@@ -52,3 +52,4 @@ SELECT TOP 1 order_date, SUM(total_amount) AS daily_sales,
 FROM orders
 GROUP BY order_date
 ORDER BY daily_sales DESC;
+

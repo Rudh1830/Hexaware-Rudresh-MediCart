@@ -20,3 +20,4 @@ db.orders.aggregate([
   { $group: { _id: "$city", avgBasket: { $avg: "$totalAmount" } } },
   { $sort: { avgBasket: -1 } }
 ]);
+

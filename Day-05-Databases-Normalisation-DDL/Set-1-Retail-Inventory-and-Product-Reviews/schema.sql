@@ -43,3 +43,4 @@ CREATE TABLE Inventory (
     CONSTRAINT FK_Inventory_Products FOREIGN KEY (sku) REFERENCES Products(sku) ON DELETE CASCADE,
     CONSTRAINT FK_Inventory_Warehouses FOREIGN KEY (warehouse_id) REFERENCES Warehouses(warehouse_id) ON DELETE CASCADE
 );
+

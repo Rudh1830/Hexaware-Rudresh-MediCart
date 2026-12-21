@@ -27,3 +27,4 @@ db.product_reviews.insertMany([
 db.product_reviews.find({ sku: "SKU001" });
 db.product_reviews.updateOne({ sku: "SKU002", customerId: "CUST102" }, { $set: { rating: 5 } });
 db.product_reviews.deleteOne({ sku: "SKU001", customerId: "CUST101" });
+

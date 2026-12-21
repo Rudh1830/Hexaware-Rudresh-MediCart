@@ -182,3 +182,4 @@ if __name__ == "__main__":
 
     prices = [100, 200, 250, 300, 400, 500, 600, 750]
     print(f"[Task 5] Pairs summing to 1000: {pairs_for_gift_card(prices, 1000)}")
+

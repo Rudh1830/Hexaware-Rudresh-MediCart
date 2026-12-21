@@ -165,3 +165,4 @@ if __name__ == "__main__":
     bf_min, bf_max = min(amounts), max(amounts)
     t_bf = (time.perf_counter() - t0) * 1000
     print(f"[Task 5] D&C min={dc_min}, max={dc_max} ({t_dc:.2f} ms) | Brute-force ({t_bf:.2f} ms)")
+

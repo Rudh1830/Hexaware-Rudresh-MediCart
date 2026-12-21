@@ -19,3 +19,4 @@ FROM Accounts
 WHERE account_type IN ('SAVINGS', 'CURRENT')
   AND opened_date BETWEEN DATEADD(DAY, -90, GETDATE()) AND GETDATE()
   AND (balance > 50000 OR branch_id = 1);
+

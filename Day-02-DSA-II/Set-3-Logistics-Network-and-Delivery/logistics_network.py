@@ -136,3 +136,4 @@ if __name__ == "__main__":
 
     route = "DEL - BOM - BLR - BOM - DEL"
     print(f"[Task 5] Is '{route}' palindrome? {is_route_palindrome(route)}")
+

@@ -48,3 +48,4 @@ HAVING MAX(principal_amount) > (
         SELECT MAX(principal_amount) AS branch_max FROM loans GROUP BY branch_id
     ) t
 );
+
