@@ -1,0 +1,12 @@
+Day,Ideal_Remaining_Points,Actual_Remaining_Points,Completed_Today,Notes
+0,22,22,0,Sprint start (committed 22 pts)
+1,19.8,22,0,Design & API scaffolding
+2,17.6,22,0,In progress on WAL-1 & WAL-2
+3,15.4,19,3,WAL-1 (3 pts) Done
+4,13.2,18,0,Mid-sprint swap: -WAL-5 (3) -WAL-6 (3) +WAL-7 (5) => total 21 pts
+5,11.0,13,5,WAL-2 (5 pts) Done
+6,8.8,13,0,Testing WAL-3 concurrency
+7,6.6,8,5,WAL-3 (5 pts) Done
+8,4.4,5,3,WAL-4 (3 pts) Done
+9,2.2,5,0,Final QA on WAL-7 refund flow
+10,0.0,0,5,WAL-7 (5 pts) Done - Sprint Complete
