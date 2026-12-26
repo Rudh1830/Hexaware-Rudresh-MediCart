@@ -22,3 +22,4 @@ An online retailer processes ~50,000 orders/day. Support agents need fast order 
   Greedy result: [4, 1, 1] (3 coins - suboptimal!)
   DP result:     [3, 3] (2 coins - optimal!)
 ```
+

@@ -18,3 +18,4 @@ A retail bank's operations team audits daily card transactions: quick lookups by
 [Task 4] Dequeued: TXN-1 | Reversed adjustment: ADJ-1
 [Task 5] D&C min=10.16, max=24998.79 (1.95 ms) | Brute-force (0.17 ms)
 ```
+
