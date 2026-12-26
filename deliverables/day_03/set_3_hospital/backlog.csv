@@ -1,0 +1,13 @@
+Issue Type,Key,Epic,Summary,As_A,I_Want,So_That,Priority_MoSCoW,Story_Points,Status
+Story,HSP-1,Booking,Search doctors by specialty,Patient,search doctors by specialty/name/location,I find the right clinician quickly,Must,2,Done
+Story,HSP-2,Booking,Book available time slot,Patient,book an open slot with Pay-at-Hospital option,my appointment is confirmed immediately,Must,3,Done
+Story,HSP-3,Booking,Prevent double-booking,Patient,be blocked if a slot was just taken with updated slots shown,I never receive a conflicting booking,Must,5,In Progress
+Story,HSP-4,Booking,View upcoming appointments,Patient,view my upcoming and past appointments list,I can track my visits easily,Should,2,In Review
+Story,HSP-5,Rescheduling and Cancellation,Cancel appointment,Patient,cancel a confirmed booking and release the slot,other patients can use the time,Must,2,Done
+Story,HSP-6,Rescheduling and Cancellation,Reschedule appointment,Patient,move my booking to a new open slot atomically,I keep my doctor without double-booking,Must,5,In Progress
+Story,HSP-7,Rescheduling and Cancellation,Apply cancellation policy,Patient,see any late-cancellation notice before confirming,there are no surprise rules,Should,2,To Do
+Story,HSP-8,Reminders,Send 24h and 2h reminders,Patient,receive push/SMS reminders 24h and 2h prior with doctor & slot,I do not miss my appointment,Must,5,To Do
+Story,HSP-9,Reminders,Manage reminder preferences,Patient,opt in/out of SMS or push notifications,I control how the hospital contacts me,Could,2,To Do
+Story,HSP-10,Doctor Schedule Management,Set weekly availability,Doctor,define recurring clinic hours and slot duration,patients only book when I work,Must,3,In Review
+Story,HSP-11,Doctor Schedule Management,Block leave/emergency slots,Doctor,block specific dates or hours as unavailable,no new appointments are booked while away,Must,3,To Do
+Story,HSP-12,Doctor Schedule Management,View daily appointment roster,Doctor,view my confirmed bookings for the day sorted by time,I can prepare for consultations,Should,2,To Do

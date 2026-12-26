@@ -1,0 +1,13 @@
+Issue Type,Key,Epic,Summary,As_A,I_Want,So_That,Priority_MoSCoW,Story_Points,Status
+Story,GRC-1,Browse and Search,Browse by category,Shopper,browse groceries by category and subcategory,I can quickly find everyday essentials,Must,2,Done
+Story,GRC-2,Browse and Search,Search by keyword,Shopper,search products by keyword with auto-suggestions,I can locate specific items immediately,Must,2,In Review
+Story,GRC-3,Browse and Search,Filter and sort products,Shopper,filter by price/brand/dietary tag and sort results,I can choose products matching my budget and needs,Should,3,In Progress
+Story,GRC-4,Browse and Search,View product details,Shopper,view product nutrition/expiry info and stock status,I can make an informed buying decision,Must,2,Done
+Story,GRC-5,Cart and Checkout,Manage cart items,Shopper,add/update/remove items in my cart,I can adjust my order before paying,Must,3,Done
+Story,GRC-6,Cart and Checkout,Complete checkout and payment,Shopper,place an order using a saved address and UPI/card/COD,my order is confirmed in under 1 minute,Must,5,In Progress
+Story,GRC-7,Cart and Checkout,Select delivery slot,Shopper,choose an available 1-hour delivery window,my groceries arrive when I am home,Must,3,To Do
+Story,GRC-8,Cart and Checkout,Apply promo code,Shopper,apply a valid coupon code at checkout,I can save money on eligible orders,Could,3,To Do
+Story,GRC-9,Delivery Tracking,View order status timeline,Shopper,view milestones from Placed to Delivered,I know the current progress of my order,Must,3,In Review
+Story,GRC-10,Delivery Tracking,Track rider on live map,Shopper,see the rider's live map pin refreshed every 15s with ETA,I can be ready at the door on arrival,Should,5,To Do
+Story,GRC-11,Delivery Tracking,Receive delivery alerts,Shopper,receive push/SMS alerts on packing and dispatch,I stay informed without opening the app,Should,3,To Do
+Story,GRC-12,Delivery Tracking,Rate completed delivery,Shopper,rate my delivery and add brief feedback,the supermarket can improve service quality,Won't,2,To Do

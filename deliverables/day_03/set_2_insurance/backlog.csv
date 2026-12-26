@@ -1,0 +1,14 @@
+Issue Type,Key,Epic,Summary,As_A,I_Want,So_That,Priority_MoSCoW,Story_Points,Status
+Story,CLM-1,Claim Registration,Select active policy,Policyholder,choose an active policy from my account,I start the claim under the right coverage,Must,2,Done
+Story,CLM-2,Claim Registration,Enter incident details,Policyholder,enter incident date/type/description with inline validation,my submission has accurate details,Must,3,Done
+Story,CLM-3,Claim Registration,Submit claim & get reference ID,Policyholder,submit my claim and receive a unique reference ID,I have proof of registration,Must,5,In Review
+Story,CLM-4,Document Upload,Upload supporting documents,Policyholder,upload PDF/JPG invoices and photos up to 10MB,adjusters have evidence to review,Must,5,In Progress
+Story,CLM-5,Document Upload,Validate & malware-scan uploads,Policyholder,receive immediate feedback if a file is unsupported or unsafe,my claim is not delayed by bad files,Must,8,To Do
+Story,CLM-6,Document Upload,Remove or replace uploaded file,Policyholder,delete or replace an uploaded document before submission,I can fix mistakes easily,Should,3,To Do
+Story,CLM-7,Claim Tracking,View claim list & status,Policyholder,see all my claims with current status badges,I know which claims need action,Must,2,In Review
+Story,CLM-8,Claim Tracking,View detailed status timeline,Policyholder,open a claim and see each milestone with timestamps,I understand where my claim is stuck,Must,3,In Progress
+Story,CLM-9,Claim Tracking,View adjuster queries,Policyholder,read additional-info requests from the adjuster,I can respond quickly,Should,3,To Do
+Story,CLM-10,Settlement Notifications,Confirmation notification,Policyholder,get an email/SMS when my claim is registered,I retain my reference number,Must,2,Done
+Story,CLM-11,Settlement Notifications,Status-change alerts,Policyholder,receive alerts whenever claim status changes,I stay updated without polling the portal,Should,3,To Do
+Story,CLM-12,Settlement Notifications,Notification preferences,Policyholder,choose email/SMS/both for claim alerts,I receive updates on my preferred channel,Could,3,To Do
+Story,CLM-13,Settlement Notifications,Payout breakdown alert,Policyholder,receive a settlement summary with payout amount and UTR,I can reconcile the bank credit,Must,5,To Do
